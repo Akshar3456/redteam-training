@@ -1,10 +1,10 @@
-THIS IS THE ENTIRE SYLLABUS FOR RED TEAMING
 
-# 🔥 RED TEAMING — Complete Offensive Cyber Ops Syllabus
+
+# 🔥 **RED TEAMING — Complete Offensive Cyber Ops Syllabus**
 
 ---
 
-## 🧠 SECTION 1: Red Team Fundamentals
+## 🧠 **SECTION 1: Red Team Fundamentals**
 - Intro to Red Teaming  
 - Red vs Blue vs Purple Teams  
 - Red Team Operation Lifecycle  
@@ -12,7 +12,7 @@ THIS IS THE ENTIRE SYLLABUS FOR RED TEAMING
 
 ---
 
-## 🔍 SECTION 2: MASTERING OSINT
+## 🔍 **SECTION 2: MASTERING OSINT**
 - Passive & Active Reconnaissance  
 - Username, Email, Phone Tracking (Sherlock, GHunt, Holehe)  
 - Metadata & Reverse Image Search (ExifTool, Forensically)  
@@ -22,9 +22,9 @@ THIS IS THE ENTIRE SYLLABUS FOR RED TEAMING
 
 ---
 
-## 💻 SECTION 3: PYTHON AND RUST FOR HACKERS
+## 💻 **SECTION 3: PYTHON AND RUST FOR HACKERS**
 
-### 🐍 Python for Hackers
+### 🐍 **Python for Hackers**
 - Basics: Syntax, Variables, Loops, Functions  
 - Networking: `socket`, `scapy`, `requests`  
 - Web Scraping & Automation (BeautifulSoup, Selenium)  
@@ -32,7 +32,7 @@ THIS IS THE ENTIRE SYLLABUS FOR RED TEAMING
 - File Encryption, Clipboard Hijacking  
 - Building Recon & Brute-Force Tools  
 
-### 🦀 Rust for Hackers
+### 🦀 **Rust for Hackers**
 - Basics: Ownership, Functions, Structs, Enums  
 - Networking: `tokio`, `reqwest`, `hyper`  
 - File Handling, Process Injection Basics  
@@ -42,7 +42,7 @@ THIS IS THE ENTIRE SYLLABUS FOR RED TEAMING
 
 ---
 
-## 💣 SECTION 4: Vulnerability Discovery & Exploitation
+## 💣 **SECTION 4: Vulnerability Discovery & Exploitation**
 - Port Scanning & Fingerprinting (Nmap, Masscan)  
 - Web App Pentesting (OWASP Top 10)  
 - Vuln Scanners (Nikto, Nessus, OpenVAS)  
@@ -51,7 +51,7 @@ THIS IS THE ENTIRE SYLLABUS FOR RED TEAMING
 
 ---
 
-## 🧠 SECTION 5: Hacker Mindset Training
+## 🧠 **SECTION 5: Hacker Mindset Training**
 - Hacker Thinking Patterns  
 - Social Engineering Pretext Creation  
 - CTF Strategy & Puzzle Solving  
@@ -59,7 +59,7 @@ THIS IS THE ENTIRE SYLLABUS FOR RED TEAMING
 
 ---
 
-## 🦠 SECTION 6: Payloads, Malware, and Keyloggers
+## 🦠 **SECTION 6: Payloads, Malware, and Keyloggers**
 - MSFVenom + Custom Payloads  
 - Educational Malware Basics  
 - Building & Analyzing Keyloggers  
@@ -68,7 +68,7 @@ THIS IS THE ENTIRE SYLLABUS FOR RED TEAMING
 
 ---
 
-## 🔐 SECTION 7: Post-Exploitation Techniques
+## 🔐 **SECTION 7: Post-Exploitation Techniques**
 - Privilege Escalation (Linux & Windows)  
 - Credential Dumping (Mimikatz, LaZagne)  
 - Backdoors, Cron Jobs, Registry Hacks  
@@ -76,7 +76,7 @@ THIS IS THE ENTIRE SYLLABUS FOR RED TEAMING
 
 ---
 
-## 🧬 SECTION 8: Red Team Ops in Real Environments
+## 🧬 **SECTION 8: Red Team Ops in Real Environments**
 - Active Directory Attacks (Kerberoasting, Pass-the-Hash)  
 - Exploiting Misconfigurations  
 - Fileless Attacks + LOLBAS  
@@ -84,7 +84,7 @@ THIS IS THE ENTIRE SYLLABUS FOR RED TEAMING
 
 ---
 
-## 🧰 SECTION 9: Custom Tools and Automation
+## 🧰 **SECTION 9: Custom Tools and Automation**
 - Recon Tool Building (Python & Rust)  
 - Automating Scans & Reports  
 - Custom CLI Red Team Utilities  
@@ -92,7 +92,7 @@ THIS IS THE ENTIRE SYLLABUS FOR RED TEAMING
 
 ---
 
-## 🎓 SECTION 10: Red Hat Cert + Defensive Crossover
+## 🎓 **SECTION 10: Red Hat Cert + Defensive Crossover**
 - RHCSA + RHCE Essentials  
 - Linux Hardening & Privilege Management  
 - Understanding Blue Team Logs  
@@ -100,10 +100,42 @@ THIS IS THE ENTIRE SYLLABUS FOR RED TEAMING
 
 ---
 
-## 🏁 SECTION 11: Final Red Team Simulation
+## 🌐 **SECTION 11: Networking in Red Teaming**
+
+### 1️⃣ **Networking Basics for Red Teaming**
+- OSI Model: Layers and how data moves  
+- TCP/IP Protocol Suite: Layers, differences, and practical use  
+- IP Addressing: Subnets, subnet masks, and CIDR  
+- Ports, Protocols, and Common Services (HTTP, FTP, DNS)
+
+### 2️⃣ **Network Scanning & Enumeration**
+- Nmap Basics: Scanning a network, identifying services  
+- Advanced Nmap Techniques: OS fingerprinting, version scanning  
+- Banner Grabbing  
+- Using `netstat` for active connection discovery
+
+### 3️⃣ **Penetration Testing Tools**
+- Wireshark: Capturing packets, analyzing traffic  
+- Netcat: Creating reverse shells, netcat scans  
+- ARP Spoofing & MITM Attacks  
+- TCP/UDP Attack Simulations (e.g., DoS, DDoS)
+
+### 4️⃣ **Advanced Networking Techniques**
+- VPN Tunneling (PPTP, OpenVPN, WireGuard)  
+- IP Spoofing & DNS Poisoning  
+- Man-in-the-Middle Attacks (MITM)  
+- Setting up Pivoting using SSH, VPN, or Reverse Proxy
+
+### 5️⃣ **Network Exploits in Red Team Ops**
+- Exploiting Vulnerable Services in a Network  
+- Bypassing Firewalls & IDS/IPS  
+- Lateral Movement using SMB, RDP, SSH  
+
+---
+
+## 🏁 **SECTION 12: Final Red Team Simulation**
 - Lab: Full Attack Simulation  
 - TryHackMe, Hack The Box, OffSec Free Labs  
 - Red Team Report Writing  
 - OPSEC, Debrief, and Reflection  
-
 
