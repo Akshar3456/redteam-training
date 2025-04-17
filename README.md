@@ -1,54 +1,109 @@
-# 🩸 redteam-training
+THIS IS THE ENTIRE SYLLABUS FOR RED TEAMING
 
-> 🕶️ Welcome to my cyber lair.  
-> This repo is my war room — where exploits are born, creds are stolen, and boxes fall.
-
----
-
-## 👾 Mission
-
-To master the art of digital infiltration and dominate every target that stands in my way.  
-One shell at a time. One flag at a time.  
-**Red team ready.**
+# 🔥 RED TEAMING — Complete Offensive Cyber Ops Syllabus
 
 ---
 
-## 🗂 Structure
-
-
----
-
-## 🛠 Tools of the Trade
-
-- Kali Linux 🐉
-- Burp Suite & ZAP 💉
-- Nmap, Gobuster, FFUF 🚪
-- Metasploit Framework 📦
-- BloodHound & Neo4j 👑
-- Custom scripts (Python/Bash) 💻
+## 🧠 SECTION 1: Red Team Fundamentals
+- Intro to Red Teaming  
+- Red vs Blue vs Purple Teams  
+- Red Team Operation Lifecycle  
+- Legal + Ethical Hacking Boundaries  
 
 ---
 
-## 📖 TryHackMe Targets
-
-| Room | Status | Link |
-|------|--------|------|
-| `Mr. Robot` | 🔴 Not started | [THM Link](https://tryhackme.com) |
-| `Basic Pentesting` | 🟡 In Progress | - |
-| `Pickle Rick` | ✅ Completed | - |
-
----
-
-## 🧬 Philosophy
-
-> *“The quieter you become, the more you can hear.”*  
-> — Ram Dass / every elite hacker ever 🕶️
+## 🔍 SECTION 2: MASTERING OSINT
+- Passive & Active Reconnaissance  
+- Username, Email, Phone Tracking (Sherlock, GHunt, Holehe)  
+- Metadata & Reverse Image Search (ExifTool, Forensically)  
+- Facial Recognition & Geolocation OSINT  
+- Google Dorks, Breach Analysis, Shodan, Censys  
+- Real-World OSINT Case Studies + Exercises  
 
 ---
 
-## 🕳️ Contact
+## 💻 SECTION 3: PYTHON AND RUST FOR HACKERS
 
-If you're reading this...  
-You're either me, or you're already compromised.
+### 🐍 Python for Hackers
+- Basics: Syntax, Variables, Loops, Functions  
+- Networking: `socket`, `scapy`, `requests`  
+- Web Scraping & Automation (BeautifulSoup, Selenium)  
+- Keyloggers, Reverse Shells, Payload Scripting  
+- File Encryption, Clipboard Hijacking  
+- Building Recon & Brute-Force Tools  
+
+### 🦀 Rust for Hackers
+- Basics: Ownership, Functions, Structs, Enums  
+- Networking: `tokio`, `reqwest`, `hyper`  
+- File Handling, Process Injection Basics  
+- Fast & Stealthy Red Team Tools  
+- AV Evasion & Portable Executables  
+- Port Scanners, Enum Tools, Malware Logic  
 
 ---
+
+## 💣 SECTION 4: Vulnerability Discovery & Exploitation
+- Port Scanning & Fingerprinting (Nmap, Masscan)  
+- Web App Pentesting (OWASP Top 10)  
+- Vuln Scanners (Nikto, Nessus, OpenVAS)  
+- CVE Hunting & Manual Exploits  
+- Metasploit Framework & Payload Use  
+
+---
+
+## 🧠 SECTION 5: Hacker Mindset Training
+- Hacker Thinking Patterns  
+- Social Engineering Pretext Creation  
+- CTF Strategy & Puzzle Solving  
+- Red Team Recon Logic Development  
+
+---
+
+## 🦠 SECTION 6: Payloads, Malware, and Keyloggers
+- MSFVenom + Custom Payloads  
+- Educational Malware Basics  
+- Building & Analyzing Keyloggers  
+- Static + Dynamic Malware Analysis  
+- Evasion and Obfuscation Intro  
+
+---
+
+## 🔐 SECTION 7: Post-Exploitation Techniques
+- Privilege Escalation (Linux & Windows)  
+- Credential Dumping (Mimikatz, LaZagne)  
+- Backdoors, Cron Jobs, Registry Hacks  
+- Maintaining Access & Lateral Movement  
+
+---
+
+## 🧬 SECTION 8: Red Team Ops in Real Environments
+- Active Directory Attacks (Kerberoasting, Pass-the-Hash)  
+- Exploiting Misconfigurations  
+- Fileless Attacks + LOLBAS  
+- Cloud (AWS, Azure) Attack Basics  
+
+---
+
+## 🧰 SECTION 9: Custom Tools and Automation
+- Recon Tool Building (Python & Rust)  
+- Automating Scans & Reports  
+- Custom CLI Red Team Utilities  
+- Real-world Toolchain Building  
+
+---
+
+## 🎓 SECTION 10: Red Hat Cert + Defensive Crossover
+- RHCSA + RHCE Essentials  
+- Linux Hardening & Privilege Management  
+- Understanding Blue Team Logs  
+- Defensive Evasion Techniques  
+
+---
+
+## 🏁 SECTION 11: Final Red Team Simulation
+- Lab: Full Attack Simulation  
+- TryHackMe, Hack The Box, OffSec Free Labs  
+- Red Team Report Writing  
+- OPSEC, Debrief, and Reflection  
+
+
