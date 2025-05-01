@@ -99,6 +99,46 @@
 - Defensive Evasion Techniques  
 
 ---
+🛰️ Module 10: Wireless Attacks (Added to Course)
+10.1 Bluetooth Attacks
+
+BLE Recon (bluetoothctl, hcitool, btlejack)
+
+MITM with btlejuice
+
+Replay and GATT injection
+
+Tools: btlejuice, crackle, gattacker, bleah
+
+10.2 Wi-Fi Attacks
+
+Packet sniffing & handshake capture (airodump-ng)
+
+Deauth attacks (aireplay-ng)
+
+PMKID attack (hcxdumptool)
+
+Rogue APs & phishing (WiFi Pumpkin, airbase-ng)
+
+Tools: aircrack-ng, Bettercap, Wifite, Fluxion
+
+10.3 ZigBee Attacks
+
+Protocol basics & use in IoT
+
+Traffic sniffing with KillerBee
+
+Replay attacks, key extraction
+
+Attacking ZigBee locks, sensors, smart lights
+
+10.4 NFC & RFID Attacks
+
+Cloning RFID/NFC cards (Proxmark3, ChameleonMini)
+
+Card emulation, skimming, replay
+
+Physical access bypass and badge cloning
 
 ## 🌐 **SECTION 11: Networking in Red Teaming**
 
