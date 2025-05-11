@@ -1,181 +1,134 @@
 
+# 🕶️ SHADOW OPS: FULL TIERED SYLLABUS
 
-# 🔥 **RED TEAMING — Complete Offensive Cyber Ops Syllabus**
+## 🟢 Tier 0: Initiate (Fundamentals & Setup)
+- Cyberwarfare basics & black hat psychology  
+- What is OPSEC? Real-world failures  
+- Setting up lab (VMs, isolated networks)  
+- Essential tools: Burp Suite, Wireshark, Nmap  
+- VPN, Tor, proxychains, MAC spoofing  
+- GitHub diary setup for daily logs
 
----
+## 🟡 Tier 1: Recon & Footprinting
+- Manual OSINT: email, image, username tracing  
+- Tools: SpiderFoot, Maltego, recon-ng  
+- Google Dorking, Shodan, Censys usage  
+- Dark web recon (onion search, paste sites)  
+- Metadata extraction from files/images  
+- Social media intel & fake persona building
 
-## 🧠 **SECTION 1: Red Team Fundamentals**
-- Intro to Red Teaming  
-- Red vs Blue vs Purple Teams  
-- Red Team Operation Lifecycle  
-- Legal + Ethical Hacking Boundaries  
+## 🔵 Tier 2: Networking & Access
+- Networking deep dive: TCP/IP, ARP, DNS, ICMP  
+- ARP spoofing, MITM attacks, DNS poisoning  
+- Manual packet crafting (Scapy, hping3)  
+- VPN pivoting, proxychains, tunneling  
+- Port scanning, banner grabbing  
+- WiFi attacks (WEP/WPA cracking, Evil Twin)
 
----
+## 🔴 Tier 3: Exploitation & Payloads
+- Vulnerability research: CVEs, fuzzing  
+- Exploiting RCE, SSRF, XXE, SQLi, XSS  
+- Shellcode crafting and encoding  
+- Payload generation with custom scripts  
+- File upload abuse and bypasses  
+- Local/remote privilege escalation
 
-## 🔍 **SECTION 2: MASTERING OSINT**
-- Passive & Active Reconnaissance  
-- Username, Email, Phone Tracking (Sherlock, GHunt, Holehe)  
-- Metadata & Reverse Image Search (ExifTool, Forensically)  
-- Facial Recognition & Geolocation OSINT  
-- Google Dorks, Breach Analysis, Shodan, Censys  
-- Real-World OSINT Case Studies + Exercises  
+## 🟣 Tier 4: Malware & Stealth Ops
+- Keylogger development (Python, C++)  
+- Reverse shell crafting (multi-stage, encrypted)  
+- Obfuscation techniques (Base64, poly/morph)  
+- Crypters and custom loaders  
+- Sandbox detection and evasion  
+- Memory injection and AV bypass
 
----
+## ⚫ Tier 5: Covert Comms & C2 Networks
+- C2 frameworks: Mythic, Sliver, Covenant  
+- DNS, ICMP, and HTTPS tunneling  
+- Stego-based channels (image, audio, text)  
+- Time-based dead drop channels  
+- End-to-end encrypted comms: Matrix, Tox, Signal  
+- Custom encrypted payload delivery
 
-## 💻 **SECTION 3: PYTHON AND RUST FOR HACKERS**
+## 🌑 Tier 6: Advanced Dark Web Ops
+- Tor internals and onion routing  
+- Hosting & managing .onion hidden services  
+- Marketplace scraping & automation  
+- Cryptocurrency OPSEC (Monero, mixers)  
+- Jabber/XMPP, Ricochet, Cwtch use  
+- Persona development with burner trails  
+- OPSEC failures case studies (BTC tracing, metadata leaks)
 
-### 🐍 **Python for Hackers**
-- Basics: Syntax, Variables, Loops, Functions  
-- Networking: `socket`, `scapy`, `requests`  
-- Web Scraping & Automation (BeautifulSoup, Selenium)  
-- Keyloggers, Reverse Shells, Payload Scripting  
-- File Encryption, Clipboard Hijacking  
-- Building Recon & Brute-Force Tools  
+## ⚙️ Tier 7: Anti-Forensics & Persistence
+- Windows artifact cleaning (Recent, Prefetch, Registry)  
+- Linux logs & bash history clearing  
+- Registry persistence, cron jobs, DLL hijacking  
+- Timestomping, ADS abuse, Event Log tampering  
+- USB/drive trace removal (PowerShell scripts)  
+- Device invisibility & footprint erasure
 
-### 🦀 **Rust for Hackers**
-- Basics: Ownership, Functions, Structs, Enums  
-- Networking: `tokio`, `reqwest`, `hyper`  
-- File Handling, Process Injection Basics  
-- Fast & Stealthy Red Team Tools  
-- AV Evasion & Portable Executables  
-- Port Scanners, Enum Tools, Malware Logic  
+## 🧬 Tier 8: Real-World Red Teaming & Simulation
+- Internal red team project simulation  
+- Adversary emulation frameworks (Atomic Red Team)  
+- CTFs (THM, HTB, VulnHub challenges)  
+- Custom exploit chain development  
+- Infrastructure mapping & lateral movement  
+- Reports, documentation, and blue team feedback
 
----
+## 🧠 Tier 9: Hacker Mindset & Espionage Tradecraft
+- Ethical use of black hat knowledge  
+- Thinking like an APT: mimic threat actor TTPs  
+- Compartmentalization & multi-layered OPSEC  
+- Air-gap exploits, rubber ducky, badUSB  
+- Disinformation and counter-OSINT  
+- Training your intuition (daily “What If” drills)
 
-## 💣 **SECTION 4: Vulnerability Discovery & Exploitation**
-- Port Scanning & Fingerprinting (Nmap, Masscan)  
-- Web App Pentesting (OWASP Top 10)  
-- Vuln Scanners (Nikto, Nessus, OpenVAS)  
-- CVE Hunting & Manual Exploits  
-- Metasploit Framework & Payload Use  
+## 🕳️ Tier ⚔️ ELITE: Shadow Sovereign Ops
 
----
+### 🩸 1. Custom Covert Toolchain Dev
+- Build your own C2 framework from scratch (Rust/Python)  
+- Implantable malware with dynamic triggers  
+- Zero-click payload delivery systems  
+- Cross-platform RAT with full AES-256 comms  
+- Fully modular exploit kit (plugin-based design)
 
-## 🧠 **SECTION 5: Hacker Mindset Training**
-- Hacker Thinking Patterns  
-- Social Engineering Pretext Creation  
-- CTF Strategy & Puzzle Solving  
-- Red Team Recon Logic Development  
+### 🧬 2. Zero-Day Tactics & Weaponization
+- Manual binary analysis for 0-day discovery  
+- Real-time fuzzing and crash triage (AFL++, LibFuzzer)  
+- Patch diffing, exploit chain crafting  
+- ROP chain creation & evasion of ASLR/NX  
+- Firmware reverse engineering (IoT, BIOS)
 
----
+### 🌐 3. Cross-Border Cyber Ops
+- Creating layered identity rings (16+ burner personas)  
+- Stealing real-world identities for deeper cover  
+- Deep fake phishing with video injection  
+- International data exfil without tripping country firewalls  
+- Payloads that adapt to geopolitical borders
 
-## 🦠 **SECTION 6: Payloads, Malware, and Keyloggers**
-- MSFVenom + Custom Payloads  
-- Educational Malware Basics  
-- Building & Analyzing Keyloggers  
-- Static + Dynamic Malware Analysis  
-- Evasion and Obfuscation Intro  
+### 🛰️ 4. Global Surveillance Subversion
+- Defeating facial recognition and biometric tracking  
+- Invisible to OSINT engines (Google, LinkedIn, Facebook)  
+- GPS spoofing and cellular ID manipulation  
+- Using satellite imagery + OPSEC combo for recon  
+- Air-gapped payloads via ultrasonic/audio beacons
 
----
+### 👁️ 5. Digital Assassination & Wipe Trails
+- Multi-threaded destruction of data traces across systems  
+- Self-mutating malware with kill-switch  
+- BIOS-level backdoor and persistence  
+- Network worm with logic bomb triggers  
+- Suicide scripts for mass wipe across remote assets
 
-## 🔐 **SECTION 7: Post-Exploitation Techniques**
-- Privilege Escalation (Linux & Windows)  
-- Credential Dumping (Mimikatz, LaZagne)  
-- Backdoors, Cron Jobs, Registry Hacks  
-- Maintaining Access & Lateral Movement  
+### 💀 6. Shadow Protocols & Psychological Warfare
+- Deep recon of personal, behavioral, and psychological patterns  
+- Targeted disinformation campaigns  
+- Social engineering with psychological blackmail precision  
+- Covert communication using language models & linguistic stego  
+- Dead-leave channels (USB drop triggers, radio bursts)
 
----
-
-## 🧬 **SECTION 8: Red Team Ops in Real Environments**
-- Active Directory Attacks (Kerberoasting, Pass-the-Hash)  
-- Exploiting Misconfigurations  
-- Fileless Attacks + LOLBAS  
-- Cloud (AWS, Azure) Attack Basics  
-
----
-
-## 🧰 **SECTION 9: Custom Tools and Automation**
-- Recon Tool Building (Python & Rust)  
-- Automating Scans & Reports  
-- Custom CLI Red Team Utilities  
-- Real-world Toolchain Building  
-
----
-
-## 🎓 **SECTION 10: Red Hat Cert + Defensive Crossover**
-- RHCSA + RHCE Essentials  
-- Linux Hardening & Privilege Management  
-- Understanding Blue Team Logs  
-- Defensive Evasion Techniques  
-
----
-🛰️ Module 10: Wireless Attacks (Added to Course)
-10.1 Bluetooth Attacks
-
-BLE Recon (bluetoothctl, hcitool, btlejack)
-
-MITM with btlejuice
-
-Replay and GATT injection
-
-Tools: btlejuice, crackle, gattacker, bleah
-
-10.2 Wi-Fi Attacks
-
-Packet sniffing & handshake capture (airodump-ng)
-
-Deauth attacks (aireplay-ng)
-
-PMKID attack (hcxdumptool)
-
-Rogue APs & phishing (WiFi Pumpkin, airbase-ng)
-
-Tools: aircrack-ng, Bettercap, Wifite, Fluxion
-
-10.3 ZigBee Attacks
-
-Protocol basics & use in IoT
-
-Traffic sniffing with KillerBee
-
-Replay attacks, key extraction
-
-Attacking ZigBee locks, sensors, smart lights
-
-10.4 NFC & RFID Attacks
-
-Cloning RFID/NFC cards (Proxmark3, ChameleonMini)
-
-Card emulation, skimming, replay
-
-Physical access bypass and badge cloning
-
-## 🌐 **SECTION 11: Networking in Red Teaming**
-
-### 1️⃣ **Networking Basics for Red Teaming**
-- OSI Model: Layers and how data moves  
-- TCP/IP Protocol Suite: Layers, differences, and practical use  
-- IP Addressing: Subnets, subnet masks, and CIDR  
-- Ports, Protocols, and Common Services (HTTP, FTP, DNS)
-
-### 2️⃣ **Network Scanning & Enumeration**
-- Nmap Basics: Scanning a network, identifying services  
-- Advanced Nmap Techniques: OS fingerprinting, version scanning  
-- Banner Grabbing  
-- Using `netstat` for active connection discovery
-
-### 3️⃣ **Penetration Testing Tools**
-- Wireshark: Capturing packets, analyzing traffic  
-- Netcat: Creating reverse shells, netcat scans  
-- ARP Spoofing & MITM Attacks  
-- TCP/UDP Attack Simulations (e.g., DoS, DDoS)
-
-### 4️⃣ **Advanced Networking Techniques**
-- VPN Tunneling (PPTP, OpenVPN, WireGuard)  
-- IP Spoofing & DNS Poisoning  
-- Man-in-the-Middle Attacks (MITM)  
-- Setting up Pivoting using SSH, VPN, or Reverse Proxy
-
-### 5️⃣ **Network Exploits in Red Team Ops**
-- Exploiting Vulnerable Services in a Network  
-- Bypassing Firewalls & IDS/IPS  
-- Lateral Movement using SMB, RDP, SSH  
-
----
-
-## 🏁 **SECTION 12: Final Red Team Simulation**
-- Lab: Full Attack Simulation  
-- TryHackMe, Hack The Box, OffSec Free Labs  
-- Red Team Report Writing  
-- OPSEC, Debrief, and Reflection  
-
+### 🧿 7. The Final Mask
+- Operate across air-gapped, dark-net, clearnet, corporate, and field ops  
+- Never leave a real fingerprint — digital or physical  
+- Your voice, typing style, IPs, patterns — completely anonymized  
+- If caught, plausible deniability and zero ties  
+- You become the myth… the digital specter
