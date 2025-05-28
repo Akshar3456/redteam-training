@@ -55,4 +55,130 @@ You're studying a modern weapon system that’s used by nations, syndicates, and
 And your job will be to understand it, defend against it, and maybe someday simulate it to protect others.
 
 
-  
+🕶️ Shadow Ops: Day 1 (Continued) - 2025-05-28
+Module 0.1 Part 2 — Threat Actors: Types, Groups & Tools
+1. Nation-State Hackers
+Who: Skilled hackers working for or sponsored by a government.
+
+Motivation: Espionage, disruption of rival nations, gaining geopolitical advantage, sabotage.
+
+Examples of Groups:
+
+Fancy Bear (APT28) — Linked to Russia, known for targeting governments, military, and political entities.
+
+Lazarus Group — Linked to North Korea, involved in cybercrime, espionage, and disruptive attacks.
+
+Equation Group — Believed linked to the US NSA, highly sophisticated espionage tools.
+
+Common Tools & Techniques:
+
+Zero-day exploits (unknown vulnerabilities)
+
+Custom malware like Stuxnet, Duqu
+
+Advanced Persistent Threat (APT) frameworks
+
+Spear phishing and supply chain attacks
+
+Notes: Nation-state hackers are stealthy, patient, and have high resources.
+
+2. Cybercriminal Groups
+Who: Organized gangs focused on financial gain.
+
+Motivation: Money through ransomware, data theft, fraud, black market sales.
+
+Examples of Groups:
+
+REvil (Sodinokibi) — Ransomware-as-a-Service, targeted businesses worldwide.
+
+DarkSide — Known for attacking large companies, including Colonial Pipeline.
+
+Carbanak Group — Specialized in bank heists via malware.
+
+Common Tools & Techniques:
+
+Ransomware (encrypting data for ransom)
+
+Banking Trojans (e.g., Zeus, Emotet)
+
+Phishing campaigns
+
+Exploit kits like RIG and GrandSoft
+
+Notes: Often use off-the-shelf malware, but some customize tools for high-value targets.
+
+3. Hacktivists
+Who: Individuals or groups driven by political or social causes.
+
+Motivation: Publicizing causes, protesting governments or corporations, causing disruption for ideological reasons.
+
+Examples of Groups:
+
+Anonymous — Decentralized group targeting governments and organizations for various causes.
+
+LulzSec — Known for high-profile website defacements and leaks.
+
+Common Tools & Techniques:
+
+DDoS attacks (e.g., using botnets or tools like LOIC)
+
+Website defacements and data leaks
+
+Social media campaigns to spread messages
+
+Notes: Their attacks are often noisy and designed for maximum visibility.
+
+4. Insider Threats
+Who: Employees, contractors, or anyone with inside access who can intentionally or unintentionally cause harm.
+
+Motivation: Financial gain, revenge, coercion (e.g., bribery), negligence.
+
+Examples:
+
+An employee stealing sensitive data to sell on the dark web.
+
+A careless worker clicking on phishing emails.
+
+Common Tools & Techniques:
+
+Direct access to data and systems (no external tools needed)
+
+Social engineering to escalate privileges or cover tracks
+
+Notes: Often the hardest to detect and defend against due to legitimate access.
+
+5. Script Kiddies
+Who: Amateur hackers with limited skills who use existing tools to cause mischief or gain notoriety.
+
+Motivation: Thrill, curiosity, reputation among peers.
+
+Examples:
+
+Individuals targeting small websites, gaming servers, or IoT devices for fun.
+
+Common Tools:
+
+Off-the-shelf tools like Metasploit, Kali Linux scripts, LOIC for DDoS
+
+Automated vulnerability scanners
+
+Notes: They are noisy and unsophisticated but can still cause real damage.
+
+🔧 Tools Summary by Threat Actor Type
+Threat Actor	Typical Tools & Techniques
+Nation-State	Zero-day exploits, custom malware (Stuxnet), spear phishing, APT toolkits
+Cybercriminals	Ransomware (REvil), banking Trojans (Zeus, Emotet), exploit kits
+Hacktivists	LOIC (DDoS), website defacements, social media campaigns
+Insider Threats	Legitimate system access, social engineering, data exfiltration
+Script Kiddies	Metasploit, automated scanners, LOIC, Kali Linux scripts
+
+📌 Key Takeaways
+Threat actors differ in motivation, skill, and resources.
+
+Understanding their goals helps design better defenses.
+
+Some actors rely on stealth (nation-states), others on loud disruption (hacktivists).
+
+Insiders are uniquely dangerous due to trusted access.
+
+Even unsophisticated actors (script kiddies) can cause damage with widely available tools.  
