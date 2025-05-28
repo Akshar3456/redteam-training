@@ -1,5 +1,5 @@
 ## 🕶️ SHADOW OPS: FULL TIERED SYLLABUS (Complete & Updated)
-### 🟢 Tier 0: Initiate (Fundamentals & Setup)
+#### 🟢 Tier 0: Initiate (Fundamentals & Setup)
 Cyberwarfare basics & black hat psychology
 
 What is OPSEC? Real-world failures
