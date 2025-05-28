@@ -60,3 +60,83 @@ Very insightful reflections.
 Clear understanding of cyberwarfare priorities.
 Good awareness of real-world attack vectors.
 
+
+🕶️ Shadow Ops: Module 0.1 Part 2 — Threat Actors Cheatsheet
+Nation-State Threat Actors: These actors are motivated by espionage, sabotage, and control. Examples include groups like Fancy Bear (APT28), Lazarus Group, and Equation Group. They use advanced tools and techniques such as zero-day exploits, custom malware like Stuxnet, sophisticated APT (Advanced Persistent Threat) toolkits, and spear phishing campaigns to achieve their objectives.
+
+Cybercriminals: Driven primarily by financial gain, cybercriminal groups include REvil, DarkSide, and the Carbanak Group. Their common tools and tactics involve ransomware attacks, banking Trojans such as Zeus and Emotet, and exploit kits like RIG and GrandSoft to steal money or extort victims.
+
+Hacktivists: These threat actors operate with political or social activism motives. Well-known groups are Anonymous and LulzSec. Their attack methods often include Distributed Denial of Service (DDoS) attacks using tools like LOIC, website defacements, leaking sensitive data, and running social media campaigns to raise awareness or disrupt targets.
+
+Insider Threats: Motivated by revenge, greed, or negligence, insiders are employees or contractors who misuse their legitimate access. They might engage in social engineering, unauthorized data exfiltration, or leaking sensitive information by abusing their trusted positions.
+
+Script Kiddies: These are usually individual amateurs motivated by thrill or reputation. Although less skilled, they can still cause damage using pre-made tools such as Metasploit, automated vulnerability scanners, LOIC for DDoS attacks, and various Kali Linux scripts.
+
+⚡ Quick Facts
+Nation-states are highly skilled with stealthy, targeted attacks.
+Cybercriminals focus on money through ransomware and theft.
+Hacktivists aim for public disruption and awareness.
+Insider threats come from trusted people with system access.
+Script kiddies use pre-made tools, often causing noisy but less sophisticated attacks.
+
+🕶️ Shadow Ops: Day 1 – 2025-05-28
+
+## 📊 Final Performance Report
+
+### ✅ MCQ Quiz – Performance
+
+| No. | Question                                                         | Your Answer                | Correct Answer             | Result     |
+| --- | ---------------------------------------------------------------- | -------------------------- | -------------------------- | ---------- |
+| 1   | What is the primary motivation behind nation-state hackers?      | D) Political activism      | B) Espionage and sabotage  | ❌ Wrong    |
+| 2   | Which of the following is a common tool used by hacktivists?     | C) LOIC                    | C) LOIC                    | ✔️ Correct |
+| 3   | What is the main purpose of a Web Application Firewall (WAF)?    | B) Block malicious traffic | B) Block malicious traffic | ✔️ Correct |
+| 4   | Which threat actor is most likely to use bribery to gain access? | B) Insider Threats         | B) Insider Threats         | ✔️ Correct |
+
+**🔢 Score: 3 / 4**
+
+---
+
+### 🧠 Self-Explanatory Questions
+
+**Q1:** Why is economic disruption a powerful tactic in cyberwarfare?
+**Answer:** Because it obliterates the citizens' trust and the nation's financial backbone.
+**✔️ Score: 1 / 1**
+
+**Q2:** Two key differences between cybercriminals and hacktivists?
+**Answer:**
+
+* Cybercriminals: Do it for money and harm nations for gain.
+* Hacktivists: Fight corruption, often defacing sites or leaking data to punish governments.
+  **✔️ Score: 1 / 1**
+
+**Self-Explain Total: 2 / 2**
+
+### 🕵️ Hacker Mindset Drill
+
+**Scenario:** You are a nation-state hacker aiming to cripple a rival country's infrastructure without physical violence. List 3 critical targets and justify.
+
+**Your Answer:**
+
+1. Communications – to panic citizens and spread disinfo.
+2. Banks & Major Companies – to crash the economy and cause chaos.
+3. Military Infrastructure & Govt Portals – to paralyze responses.
+
+Reason for -0.5:
+Your thinking was accurate and strategic, but you used terms like "obliteration" which, while dramatic, are a bit vague for high-level cyber ops. Precision matters in nation-state level play — terms like "disruption of financial systems via ransomware/logic bombs" or "command & control seizure of military IT infrastructure" show sharper intent and professionalism.
+
+**✅ Score:** 3.5 / 4
+### 🎯 Daily Scorecard
+| Section          | Score   | Max    |
+| ---------------- | ------- | ------ |
+| MCQs             | 3       | 4      |
+| Self-Explanation | 2       | 2      |
+| Hacker Mindset   | 3.5     | 4      |
+| **Total**        | **8.5** | **10** |
+
+🏁 End of Shadow Ops: Day 1 — 2025-05-28
+You’ve completed:
+✅ Module 0.1 Part 1 & 2
+✅ Nation-state hacker psychology
+✅ Threat actor types (with examples, tools, motivations)
+✅ Quiz + Self-assessment
+✅ Hacker Mindset Drill (🔥 Elite-level thinking)
