@@ -1,5 +1,6 @@
-## 🕶️ SHADOW OPS: FULL TIERED SYLLABUS (Complete & Updated)
-# 🟢 Tier 0: Initiate (Fundamentals & Setup)
+# 🕶️ SHADOW OPS: FULL TIERED SYLLABUS (Complete & Updated)
+
+## 🟢 Tier 0: Initiate (Fundamentals & Setup)
 Cyberwarfare basics & black hat psychology
 
 What is OPSEC? Real-world failures
@@ -12,7 +13,7 @@ VPN, Tor, proxychains, MAC spoofing
 
 GitHub diary setup for daily logs
 
-🟡 Tier 1: Recon & Footprinting
+## 🟡 Tier 1: Recon & Footprinting
 Manual OSINT: email, image, username tracing
 
 Tools: SpiderFoot, Maltego, recon-ng
@@ -25,7 +26,7 @@ Metadata extraction from files/images
 
 Social media intel & fake persona building
 
-🟠 Tier 1.5: Scripting & Automation
+## 🟠 Tier 1.5: Scripting & Automation
 Scripting basics: Python, Bash, PowerShell fundamentals
 
 Writing automation scripts for recon and exploitation
@@ -38,7 +39,7 @@ Practical exercises: automated reconnaissance, basic exploit scripting
 
 Introduction to scripting in offensive security workflows
 
-🔵 Tier 2: Networking & Access
+## 🔵 Tier 2: Networking & Access
 Networking deep dive: TCP/IP, ARP, DNS, ICMP
 
 ARP spoofing, MITM attacks, DNS poisoning
@@ -51,7 +52,7 @@ Port scanning, banner grabbing
 
 WiFi attacks (WEP/WPA cracking, Evil Twin)
 
-🔴 Tier 3: Exploitation & Payloads
+## 🔴 Tier 3: Exploitation & Payloads
 Vulnerability research: CVEs, fuzzing
 
 Exploiting RCE, SSRF, XXE, SQLi, XSS
@@ -64,7 +65,7 @@ File upload abuse and bypasses
 
 Local/remote privilege escalation
 
-🟣 Tier 4: Malware & Stealth Ops
+## 🟣 Tier 4: Malware & Stealth Ops
 Keylogger development (Python, C++)
 
 Reverse shell crafting (multi-stage, encrypted)
@@ -77,7 +78,7 @@ Sandbox detection and evasion
 
 Memory injection and AV bypass
 
-⚫ Tier 5: Covert Comms & C2 Networks
+## ⚫ Tier 5: Covert Comms & C2 Networks
 C2 frameworks: Mythic, Sliver, Covenant
 
 DNS, ICMP, and HTTPS tunneling
@@ -90,7 +91,7 @@ End-to-end encrypted comms: Matrix, Tox, Signal
 
 Custom encrypted payload delivery
 
-🌑 Tier 6: Advanced Dark Web Ops
+## 🌑 Tier 6: Advanced Dark Web Ops
 Tor internals and onion routing
 
 Hosting & managing .onion hidden services
@@ -105,7 +106,7 @@ Persona development with burner trails
 
 OPSEC failures case studies (BTC tracing, metadata leaks)
 
-⚙️ Tier 7: Anti-Forensics & Persistence
+## ⚙️ Tier 7: Anti-Forensics & Persistence
 Windows artifact cleaning (Recent, Prefetch, Registry)
 
 Linux logs & bash history clearing
@@ -118,7 +119,7 @@ USB/drive trace removal (PowerShell scripts)
 
 Device invisibility & footprint erasure
 
-🧬 Tier 8: Real-World Red Teaming & Simulation
+## 🧬 Tier 8: Real-World Red Teaming & Simulation
 Internal red team project simulation
 
 Adversary emulation frameworks (Atomic Red Team)
@@ -131,7 +132,7 @@ Infrastructure mapping & lateral movement
 
 Reports, documentation, and blue team feedback
 
-🧠 Tier 9: Hacker Mindset & Espionage Tradecraft
+## 🧠 Tier 9: Hacker Mindset & Espionage Tradecraft
 Ethical use of black hat knowledge
 
 Thinking like an APT: mimic threat actor TTPs
@@ -145,7 +146,8 @@ Disinformation and counter-OSINT
 Training your intuition (daily “What If” drills)
 
 ## 🕳️ Tier ⚔️ ELITE: Shadow Sovereign Ops
-1. Custom Covert Toolchain Dev
+
+## 1. Custom Covert Toolchain Dev
 
 Build your own C2 framework from scratch (Rust/Python)
 
@@ -157,7 +159,7 @@ Cross-platform RAT with full AES-256 comms
 
 Fully modular exploit kit (plugin-based design)
 
-2. Zero-Day Tactics & Weaponization
+## 2. Zero-Day Tactics & Weaponization
 
 Manual binary analysis for 0-day discovery
 
@@ -169,7 +171,7 @@ ROP chain creation & evasion of ASLR/NX
 
 Firmware reverse engineering (IoT, BIOS)
 
-3. Cross-Border Cyber Ops
+## 3. Cross-Border Cyber Ops
 
 Creating layered identity rings (16+ burner personas)
 
@@ -181,7 +183,7 @@ International data exfil without tripping country firewalls
 
 Payloads that adapt to geopolitical borders
 
-4. Global Surveillance Subversion
+## 4. Global Surveillance Subversion
 
 Defeating facial recognition and biometric tracking
 
@@ -193,7 +195,7 @@ Using satellite imagery + OPSEC combo for recon
 
 Air-gapped payloads via ultrasonic/audio beacons
 
-5. Digital Assassination & Wipe Trails
+## 5. Digital Assassination & Wipe Trails
 
 Multi-threaded destruction of data traces across systems
 
@@ -205,7 +207,7 @@ Network worm with logic bomb triggers
 
 Suicide scripts for mass wipe across remote assets
 
-6. Shadow Protocols & Psychological Warfare
+## 6. Shadow Protocols & Psychological Warfare
 
 Deep recon of personal, behavioral, and psychological patterns
 
@@ -217,7 +219,7 @@ Covert communication using language models & linguistic stego
 
 Dead-leave channels (USB drop triggers, radio bursts)
 
-7. The Final Mask
+## 7. The Final Mask
 
 Operate across air-gapped, dark-net, clearnet, corporate, and field ops
 
