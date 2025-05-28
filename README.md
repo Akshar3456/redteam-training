@@ -1,4 +1,4 @@
-🕶️ SHADOW OPS: FULL TIERED SYLLABUS (Complete & Updated)
+## 🕶️ SHADOW OPS: FULL TIERED SYLLABUS (Complete & Updated)
 🟢 Tier 0: Initiate (Fundamentals & Setup)
 Cyberwarfare basics & black hat psychology
 
@@ -144,7 +144,7 @@ Disinformation and counter-OSINT
 
 Training your intuition (daily “What If” drills)
 
-🕳️ Tier ⚔️ ELITE: Shadow Sovereign Ops
+## 🕳️ Tier ⚔️ ELITE: Shadow Sovereign Ops
 1. Custom Covert Toolchain Dev
 
 Build your own C2 framework from scratch (Rust/Python)
