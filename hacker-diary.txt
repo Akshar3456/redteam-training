@@ -31,3 +31,32 @@ Civilians & Disinformation: A well-placed fake viral news campaign during chaos 
 - Focus on critical infrastructure: finance, government, communications, defense.
 - Chaos doesn’t need fire — just packets.
 
+📝 Cheatsheet: Module 0.1 Part 1 — Cyberwarfare Basics & Black Hat Psychology
+Key Concepts:
+Cyberwarfare: The use of digital attacks to disrupt or damage a nation’s systems.
+Nation-state hackers: Highly skilled attackers working for a country to target other nations.
+Target priority: Large companies, banks, government websites, and military infrastructure.
+Black Hat Psychology: Understanding motives like financial gain, espionage, disruption.
+OPSEC (Operational Security): Protecting sensitive info and minimizing attack surface.
+Threat Actors: Nation-level hackers, black hats, hacktivists.
+Bribing Insiders: A powerful attack method to get inside access and sensitive data.
+WAF (Web Application Firewall): Security tool to block malicious traffic before it reaches a web server.
+
+Common Threats and Attack Methods:
+DDoS Attacks: Overloading servers to cause downtime.
+Data Theft: Stealing sensitive info or money.
+Bypassing Security: Exploiting weaknesses in firewalls, IDS, or WAF.
+Insider Threats: Using bribed or compromised employees.
+
+📚 Summary of Today’s Learning
+You understood the mindset of a nation-state hacker targeting key infrastructure.
+You explored the importance of OPSEC and insider threats.
+You learned about the purpose and role of defensive tools like WAF.
+You practiced answering mindset and threat actor questions honestly.
+You started documenting your learning process in a hacker diary.
+
+🎯 Mindset Score: 9/10
+Very insightful reflections.
+Clear understanding of cyberwarfare priorities.
+Good awareness of real-world attack vectors.
+
