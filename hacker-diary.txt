@@ -1,1 +1,26 @@
-Day 0: I chose chaos 💥
+🕶️ Shadow Ops: Day 1 - 2025-05-23
+
+🚀 Module 0.1 - Part 1: Cyberwarfare Basics & Black Hat Psychology
+
+✅ Topics Covered:
+- Nation-state hacker mindset
+- How to paralyze a nation without firing a bullet
+- Psychological tactics in cyberwarfare
+
+🧠 Hacker Mindset Drill:
+"If I were a nation-state hacker, what would I target first to paralyze a country — without firing a single bullet?"
+
+Prometheus07's Response:
+1. Target the biggest influential company to freeze funding pipelines.
+2. Breach major banks — destroy servers, steal funds, cause national panic.
+3. Attack government portals and finally military infrastructure to paralyze completely.
+
+📌 Key Takeaways:
+- Always think like a threat actor with high-impact, low-visibility strategy.
+- Economic, infrastructure, and data strikes are more powerful than physical force.
+- Cyberwarfare is about disruption and control — not noise.
+
+📎 Cheatsheet:
+- Focus on critical infrastructure: finance, government, communications, defense.
+- Chaos doesn’t need fire — just packets.
+
