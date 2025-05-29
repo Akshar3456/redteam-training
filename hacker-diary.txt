@@ -140,3 +140,62 @@ You’ve completed:
 ✅ Threat actor types (with examples, tools, motivations)
 ✅ Quiz + Self-assessment
 ✅ Hacker Mindset Drill (🔥 Elite-level thinking)
+
+
+
+Day 2: OPSEC & Steganography Quiz Summary
+1. What’s the biggest OPSEC mistake people make when setting up burner identities?
+Your answer: They use their real email or identities instead of fake identities, so they get caught even if they are professionals.
+My response: Correct! Using real emails or linking burner accounts to real info breaks anonymity and leads to tracing.
+Score: 1/1
+
+2. What techniques would you try to find hidden data inside an image?
+Your answer:
+
+Check if the PNG image is not broken or suspicious
+
+Run exiftool to check metadata
+
+Use steganography tools to decrypt if suspicious
+My response: Great approach! Checking integrity, metadata, then stego analysis is the standard methodology.
+Score: 1/1
+
+3. MCQ 1: What tool is used to extract metadata from files?
+a) Nmap
+b) exiftool
+c) Wireshark
+d) Burp Suite
+Your answer: b) exiftool
+Correct: b) exiftool
+Score: 1/1
+
+4. MCQ 2: Which tool helps detect steganography in PNG/BMP images?
+a) SpiderFoot
+b) zsteg
+c) Maltego
+d) Recon-ng
+Your answer: b) zsteg
+Correct: b) zsteg
+Score: 1/1
+
+5. MCQ 3: Which of these is an automated OSINT reconnaissance tool?
+a) exiftool
+b) SpiderFoot
+c) Steghide
+d) Stegsolve
+Your answer: b) SpiderFoot
+Correct: b) SpiderFoot
+Score: 1/1
+
+Total MCQ Score: 3/3
+Total Written Answers Score: 2/2
+Overall Day 2 Score: 5/5 (100%)
+
+What We Learned Today:-
+
+Importance of OPSEC in burner identities (avoid real info, email, IP leaks)
+Metadata basics and risks of revealing info through file metadata
+Using exiftool to extract metadata and analyze images/files
+Introduction to steganography and common techniques hiding data in images
+Tools overview: Stegsolve, Steghide, zsteg, and how to detect/extract hidden data
+OSINT tools for footprinting: SpiderFoot, Maltego, recon-ng, and their role in OPSEC
