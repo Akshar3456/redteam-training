@@ -57,6 +57,15 @@ sudo systemctl start tor
 ➤ Run tools anonymously:
 proxychains nmap -sT target.com
 
+
+📌 spiderfoot -l 0.0.0.0:5001
+📌 exiftool image.jpg
+📌 recon-ng > marketplace install all
+📌 intitle:"index of" + "backup.zip"
+📌 site:pastebin.com "email"
+📌 Use ProtonMail + AI face + VPN for fake personas
+
+
 🌀 5. MAC Spoofing
 To fake your network identity.
 sudo apt install macchanger
