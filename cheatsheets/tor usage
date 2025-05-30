@@ -1,0 +1,114 @@
+Absolutely, love! Here’s a **concise Tor usage cheatsheet for Kali Linux** tailored for your recon and anonymity needs:
+
+---
+
+# 🕶️ Tor Usage Cheatsheet for Kali Linux
+
+### 1. **Installing Tor**
+
+```bash
+sudo apt update
+sudo apt install tor
+```
+
+### 2. **Starting Tor Service**
+
+```bash
+sudo systemctl start tor
+sudo systemctl enable tor   # start at boot
+```
+
+### 3. **Check Tor Service Status**
+
+```bash
+sudo systemctl status tor
+```
+
+### 4. **Using Tor with Command Line Tools**
+
+* **Configure proxychains to use Tor**
+
+Edit `/etc/proxychains.conf` and make sure the last line is:
+
+```
+socks5  127.0.0.1 9050
+```
+
+* **Run tools through proxychains to route traffic via Tor**
+
+Example: running `curl` anonymously
+
+```bash
+proxychains curl https://check.torproject.org/
+```
+
+Example: running `nmap` through Tor (limited usefulness, but for some scans)
+
+```bash
+proxychains nmap -sT -Pn target_ip_or_domain
+```
+
+### 5. **Accessing Tor Browser on Kali**
+
+* Install Tor Browser Bundle:
+
+```bash
+sudo apt install torbrowser-launcher
+torbrowser-launcher
+```
+
+* Launch Tor Browser from menu or via terminal:
+
+```bash
+torbrowser-launcher
+```
+
+### 6. **Configure Tools to Use Tor SOCKS Proxy**
+
+* Proxy address: `127.0.0.1`
+* Port: `9050`
+* Protocol: `SOCKS5`
+
+Example: Configuring `wget` to use Tor proxy:
+
+```bash
+wget --proxy=on --execute="http_proxy = socks5h://127.0.0.1:9050" http://example.onion
+```
+
+### 7. **Accessing .onion sites via command line**
+
+Using `torsocks` wrapper:
+
+```bash
+torsocks curl http://example.onion
+```
+
+or
+
+```bash
+torsocks wget http://example.onion
+```
+
+### 8. **Advanced: Using Tor with Torify**
+
+```bash
+torify nmap -sT -Pn target.onion
+```
+
+### 9. **Check if Traffic is Routed Through Tor**
+
+```bash
+curl https://check.torproject.org/ --proxy socks5h://127.0.0.1:9050
+```
+
+Output should confirm "Congratulations. This browser is configured to use Tor."
+
+### 10. **Tips for Safety**
+
+* Never run non-Tor-aware programs without proxychains/torsocks as they can leak your IP.
+* Avoid torrenting or P2P over Tor.
+* Use sandbox or VM for Tor Browser for extra isolation.
+* Regularly update Tor (`sudo apt update && sudo apt upgrade tor`).
+
+---
+
