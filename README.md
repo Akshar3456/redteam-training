@@ -52,6 +52,50 @@ Port scanning, banner grabbing
 
 WiFi attacks (WEP/WPA cracking, Evil Twin)
 
+## 🧩 Tier 2.5: Operating System Mastery
+Deep understanding of Windows, Linux & Android internals
+
+🟣 Linux Internals & Offense
+File system structure & permissions
+
+Process management, signals, and background jobs
+
+Init systems (SysVinit, systemd)
+
+Logs, cron jobs, journald, rsyslog
+
+Linux privilege escalation techniques
+
+Bash scripting & offensive automation
+
+Linux anti-forensics & persistence tricks
+
+🔵 Windows Internals & Offense
+Windows architecture & file system (NTFS, Registry)
+
+User Account Control (UAC), tokens, sessions
+
+PowerShell for offense & automation
+
+Scheduled tasks, services, WMI abuse
+
+Windows logging and event tracing (ETW)
+
+Registry abuse & persistence
+
+Common Windows PE structure & DLL hijacking
+
+🟢 Android OS Basics (Initial Exposure)
+Android file system layout
+
+APK structure and decompiling
+
+Understanding Android permissions
+
+Data storage paths and extraction
+
+Rooting basics, reverse engineering apps
+
 ## 🔴 Tier 3: Exploitation & Payloads
 Vulnerability research: CVEs, fuzzing
 
