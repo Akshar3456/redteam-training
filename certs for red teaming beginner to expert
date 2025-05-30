@@ -1,0 +1,52 @@
+
+## 🔥 Beginner to Expert Red Teaming Cert Roadmap
+
+### 1. **Beginner: eJPT (eLearnSecurity Junior Penetration Tester)**
+
+* Learn pentesting basics, tools, and mindset.
+* Foundation for all red teaming skills.
+
+### 2. **Early Intermediate: eCPPTv2 (eLearnSecurity Certified Professional Penetration Tester)**
+
+* Hands-on pentesting skills, web, network, and report writing.
+* Introduces more real-world red team tactics.
+
+### 3. **Intermediate: CRTP (Certified Red Team Professional)**
+
+* Focus on Windows Active Directory attacks and persistence.
+* Critical for enterprise environment red teaming.
+
+### 4. **Advanced Intermediate: CRTE (Certified Red Team Expert)**
+
+* Builds on CRTP with advanced AD attacks, evasion, lateral movement.
+* Deepens stealth and persistence knowledge.
+
+### 5. **Advanced: OSCE (Offensive Security Certified Expert)**
+
+* Advanced exploitation, stealth techniques, bypassing defenses.
+* Very hands-on and technical.
+
+### 6. **Expert: GIAC GART (GIAC Assessing and Red Teaming)**
+
+* Validates professional-level red team knowledge.
+* Covers assessment, advanced tactics, and reporting.
+
+### 7. **Expert/Elite: MITRE ATT\&CK Defender (MAD) Certifications**
+
+* Master adversary emulation using ATT\&CK framework.
+* Essential for modern red teams coordinating with blue teams.
+
+---
+
+## Summary Table
+
+| Level                 | Certification                | Focus Area                            | Provider           |
+| --------------------- | ---------------------------- | ------------------------------------- | ------------------ |
+| Beginner              | eJPT                         | Basic pentesting                      | eLearnSecurity     |
+| Early Intermediate    | eCPPTv2                      | Practical pentesting + red team intro | eLearnSecurity     |
+| Intermediate          | CRTP                         | AD attacks & persistence              | Pentester Academy  |
+| Advanced Intermediate | CRTE                         | Advanced AD attacks & evasion         | Pentester Academy  |
+| Advanced              | OSCE                         | Exploitation, stealth, bypass         | Offensive Security |
+| Expert                | GIAC GART                    | Red team tactics & assessment         | SANS Institute     |
+| Expert/Elite          | MITRE ATT\&CK Defender (MAD) | Adversary emulation & threat intel    | MITRE              |
+
