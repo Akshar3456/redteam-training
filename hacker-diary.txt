@@ -200,3 +200,167 @@ Using exiftool to extract metadata and analyze images/files
 Introduction to steganography and common techniques hiding data in images
 Tools overview: Stegsolve, Steghide, zsteg, and how to detect/extract hidden data
 OSINT tools for footprinting: SpiderFoot, Maltego, recon-ng, and their role in OPSEC
+
+
+
+
+✅ 📜 Day 3 Recap: What You Mastered
+🔍 Manual OSINT
+Email tracing, username checks, image OSINT
+
+Tools like Hunter.io, EmailRep, ExifTool, Google Reverse Image Search
+
+🛠️ Recon Tools
+SpiderFoot: Automated recon framework (passive + active)
+
+Maltego: Link analysis & entity mapping
+
+Recon-ng: CLI recon framework with modular plug-ins
+
+Google Dorking: Advanced search filters for sensitive data
+
+Shodan & Censys: Search engines for IoT/internet-exposed devices
+
+🌒 Dark Web Recon
+Onion search engines (Ahmia, Candle)
+
+Pastebin scraping
+
+OPSEC with TOR and fake accounts
+
+📁 Metadata Extraction
+ExifTool, Strings, Binwalk, PDFid
+
+Manual + automated metadata analysis
+
+🧑‍🎤 Fake Persona Building
+Name, backstory, face, email, GitHub, and social presence
+
+AI-generated faces, encrypted emails, secure creation flows
+
+Key rule: Never tie fake personas back to you. Ever.
+
+🧽 4. Wipe Metadata (Anti-Forensics)
+mat2 file.jpg
+
+| Tool                    | Use                                     |
+| ----------------------- | --------------------------------------- |
+| **Skynet.onion**        | Onion directory                         |
+| **OnionShare**          | Share files safely                      |
+| **Recon-ng (Tor Mode)** | Tor recon scripting                     |
+| **DarkSearch.io**       | .onion indexing engine (when available) |
+
+| Tool                       | Purpose                          |
+| -------------------------- | -------------------------------- |
+| **Onion Search Engine**    | Find .onion sites                |
+| **Ahmia.fi**               | Clearnet index of onion domains  |
+| **Dark.fail**              | Monitors legit dark web sites    |
+| **IntelX.io**              | Email leaks, hashes, dumps       |
+| **DeHashed / Leak-Lookup** | Searchable breach data           |
+| **0x00sec forums**         | Hacking intel discussions        |
+| **Hunchly**                | Evidence capture (optional tool) |
+
+🔐 Requirements & Safety
+Use Tails OS or Kali with Tor/VPN combo
+
+Use Tor Browser (never standard browsers)
+
+Never log into anything personal
+
+Stay anonymous — your OPSEC matters here
+
+
+🔍 Step-by-Step Google Dorking Drill
+We'll target a safe and publicly known domain for training purposes:
+✅ site:example.com — replace with your own lab/test domain later.
+
+🥷 Dork #1: Find Exposed PDF Files
+
+filetype:pdf site:example.com
+🧠 Goal: Search for any PDF files indexed from this domain.
+
+🥷 Dork #2: Search for Login Pages
+
+inurl:login site:example.com
+🧠 Goal: Discover login pages that may be publicly accessible.
+
+🥷 Dork #3: Look for Exposed Directories
+
+intitle:"index of" site:example.com
+🧠 Goal: Spot open directory listings with downloadable files or structure info.
+
+✅ Try this now:
+Open Google in a private/incognito window.
+
+Paste each dork one-by-one.
+
+Observe the results. Are there files, login portals, or open directories?
+
+Screenshot or note interesting results if any (don’t engage — just observe).
+
+❗OPSEC Reminder:
+Never test live government, private corp, or real targets without authorization.
+
+Practice only on your own assets, public bug bounty targets, or CTF domains.
+
+Domain intelligence
+
+IP data leaks
+
+Social media trace
+
+Dark web monitoring
+
+WHOIS, subdomains, breaches, etc.
+
+🛠️ Step 1: Install SpiderFoot (Kali Linux / Ubuntu)
+
+sudo apt update && sudo apt install spiderfoot -y
+If you prefer the latest GitHub version:
+git clone https://github.com/smicallef/spiderfoot.git
+cd spiderfoot
+pip3 install -r requirements.txt
+python3 sf.py
+
+🧭 Step 2: Launch the GUI (Web Interface)
+Run:
+python3 sf.py
+Then open your browser and go to:
+http://127.0.0.1:5001
+
+🧪 Step 3: Create Your First Scan
+On the GUI dashboard, click “New Scan”.
+
+Target:
+Example: example.com (or your own domain or test CTF IP)
+
+Scan Name:
+day3-recon-test (or anything you like)
+
+Choose Modules:
+Click “Select All” (or manually pick Recon, Metadata, WHOIS, Leaks, etc.)
+
+Click Run Scan.
+
+📊 Step 4: Analyze Results
+After a few minutes:
+
+View collected emails, subdomains, metadata, and breaches
+
+Check linked hosts, IP, socials, and geolocation
+
+Export as HTML/CSV/PDF for documentation
+
+⚡ CLI Mode (Optional)
+To run from the terminal:
+python3 sfcli.py --target example.com --scanname shadow-ops-day3 --use-modules ALL
+
+✅ Mini Task
+Run a SpiderFoot scan on:
+
+Your personal test domain or local CTF target
+
+Save/export the results
+
+Summarize your key findings (emails, leaked data, hosts)
+
