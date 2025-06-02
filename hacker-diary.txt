@@ -364,3 +364,38 @@ Save/export the results
 
 Summarize your key findings (emails, leaked data, hosts)
 
+
+
+
+
+Mini Quiz Results:
+
+Question	Your Answer	Correct?
+1	c	❌ (Correct: b)
+2	b	✅
+3	b	✅
+4	a	✅
+5	b	✅
+6	Correct	✅
+7	Correct	✅
+
+Your Score: 6/7 (86%)
+
+Hacker Mindset Exercise:
+Your step-by-step approach to directory permission check and change was very practical and focused. Score: 9/10
+
+Summary of Day 1.5 - OS Mastery: Linux Permissions
+/etc/passwd: stores user account info, readable by all
+
+/etc/shadow: stores password hashes, root only
+
+chmod 600: read/write for owner only, no access for others
+
+Adding user: useradd
+
+Permission denied usually means no write access in the parent directory
+
+User permissions can be checked with ls -l
+
+Change permissions with chmod if you have rights
+
