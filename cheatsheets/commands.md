@@ -72,3 +72,18 @@ sudo apt install macchanger
 sudo ip link set wlan0 down
 sudo macchanger -r wlan0
 sudo ip link set wlan0 up
+
+
+
+| Command              | Purpose                              |
+| -------------------- | ------------------------------------ |
+| `pwd`                | Show current directory               |
+| `ls -l`              | List files with detailed permissions |
+| `chmod 600 filename` | Owner read/write, no one else access |
+| `chmod 700 dirname`  | Owner full access (rwx), no one else |
+| `useradd username`   | Add a new user                       |
+| `passwd username`    | Set/change user password             |
+| `su username`        | Switch user                          |
+| `mkdir dirname`      | Create directory                     |
+| `cd dirname`         | Change directory                     |
+
