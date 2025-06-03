@@ -399,3 +399,19 @@ User permissions can be checked with ls -l
 
 Change permissions with chmod if you have rights
 
+
+
+🗓️ Daily Summary – Windows Tier 2.5: Privilege Escalation Basics
+Today you:
+
+✅ Identified system and user binary locations
+✅ Reviewed Windows user and admin group management
+✅ Explored commands like net user, net localgroup
+✅ Learned the idea of privilege escalation in CTFs
+✅ Understood how to spot privilege escalation vectors like:
+
+Misconfigurations
+
+Scheduled tasks
+
+Stored credentials
