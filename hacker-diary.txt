@@ -409,9 +409,27 @@ Today you:
 ✅ Explored commands like net user, net localgroup
 ✅ Learned the idea of privilege escalation in CTFs
 ✅ Understood how to spot privilege escalation vectors like:
-
 Misconfigurations
-
 Scheduled tasks
-
 Stored credentials
+
+✅ Bonus Hacker Mindset Answer Evaluation
+🔎 Scenario Recap:
+You find a writable service binary running as SYSTEM. What do you do?
+
+🧠 Your Answer:
+"If I find a service running as SYSTEM, I can add various things like a netcat listener, a malicious file to execute in order to get full access, or add a user to the Administrators group for escalated privileges."
+
+| Aspect                                                    | Points   | Comments                                                                                                      |
+| --------------------------------------------------------- | -------- | ------------------------------------------------------------------------------------------------------------- |
+| 🛠️ Understands privilege escalation via writable service | ✅ 2/2    | You clearly understand the core vulnerability.                                                                |
+| 🐚 Payload ideas (Netcat, user add, reverse shell)        | ✅ 2/2    | Great ideas — netcat listener or malicious script are solid options.                                          |
+| 🔒 Practical application                                  | ⚠️ 0.5/1 | Slightly vague on **how** to exploit (e.g., replace the binary, restart the service). Could be more specific. |
+
+
+| Category             | Previous | Bonus | Final             |
+| -------------------- | -------- | ----- | ----------------- |
+| Quiz + Short Answers | 8 / 10   | —     | 8 / 10            |
+| Hacker Mindset       | 4 / 10   | +4.5  | **8.5 / 10**      |
+| **Total**            | 12 / 20  | +4.5  | **16.5 / 20** ✅🎉 |
+
