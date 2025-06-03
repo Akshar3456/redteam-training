@@ -87,3 +87,46 @@ sudo ip link set wlan0 up
 | `mkdir dirname`      | Create directory                     |
 | `cd dirname`         | Change directory                     |
 
+
+
+| **Purpose**               | **Command**                                 |
+| ------------------------- | ------------------------------------------- |
+| List users                | `net user`                                  |
+| See groups                | `net localgroup`                            |
+| See who is admin          | `net localgroup Administrators`             |
+| Add user to admin         | `net localgroup Administrators <user> /add` |
+| Create new user           | `net user newuser password /add`            |
+| Change directory          | `cd`                                        |
+| List directory            | `dir`                                       |
+| See environment variables | `set`                                       |
+| Open Task Manager         | `taskmgr`                                   |
+| See running tasks         | `tasklist`                                  |
+| Check current user        | `whoami`                                    |
+| Get system info           | `systeminfo`                                |
+| Run command as admin      | `runas /user:Administrator cmd`             |
+
+
+# View all user accounts
+net user
+
+# View group memberships
+net localgroup
+
+# Add user to administrators group
+net localgroup Administrators username /add
+
+# View scheduled tasks
+schtasks /query /fo LIST /v
+
+# Create new user
+net user winshadow P@ssword123 /add
+
+# Check current user
+whoami
+
+# Run as administrator
+runas /user:Administrator cmd
+
+# Find files with sensitive info
+dir /s *pass*  # (Look for creds)
+
