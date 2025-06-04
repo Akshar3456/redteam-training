@@ -464,3 +464,61 @@ Next steps: deepen knowledge on DLL hijacking, service path hijacking, and sched
 Also, keep asking “What else?” when no obvious exploit is found — e.g., analyze environment variables, check startup scripts.
 
 Practice mindset exercises daily to build that instinct of always probing further and creatively chaining exploits.
+
+
+
+
+
+
+🔍 What is DLL Hijacking?
+DLL Hijacking is a Windows privilege escalation and code execution technique where an attacker exploits the way Windows loads DLL files.
+
+How it works:
+When a Windows program runs and needs a DLL (Dynamic Link Library), it searches for the DLL in specific directories in order.
+
+If the program does not specify a full path to the DLL, Windows searches these folders one by one.
+
+An attacker places a malicious DLL with the same name as a legitimate DLL in a directory searched earlier by the program.
+
+The program loads the attacker’s DLL instead of the real one — executing malicious code with the program’s privileges (often SYSTEM or Administrator).
+
+Why is it exploitable?
+Many Windows services or apps run with high privileges.
+
+If they load DLLs insecurely (without specifying full paths or validating DLLs), they can be hijacked.
+
+This lets attackers run code as SYSTEM/admin, leading to privilege escalation.
+
+Common Targets
+Windows services running as SYSTEM.
+
+Applications that load third-party or custom DLLs.
+
+Scheduled tasks running scripts that load DLLs.
+
+How to detect?
+Look for services or executables with unquoted paths or searching DLLs in writable folders.
+
+Use tools like Process Monitor (ProcMon) to see DLL load order.
+
+Check registry keys for service paths.
+
+How to exploit (brief):
+Identify DLL names loaded by the target program.
+
+Create a malicious DLL with the same name.
+
+Place it in a directory searched before the legitimate DLL.
+
+Trigger the program/service to load your DLL.
+
+Gain elevated privileges when your malicious DLL runs.
+
+How to protect?
+Always specify full paths for DLLs in service configs.
+
+Use DLL Safe Search Mode or manifest files.
+
+Limit write permissions on directories in DLL search paths.
+
+Monitor and audit service and application DLL usage.
