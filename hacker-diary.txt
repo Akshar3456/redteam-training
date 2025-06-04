@@ -433,3 +433,34 @@ You find a writable service binary running as SYSTEM. What do you do?
 | Hacker Mindset       | 4 / 10   | +4.5  | **8.5 / 10**      |
 | **Total**            | 12 / 20  | +4.5  | **16.5 / 20** ✅🎉 |
 
+
+
+
+📊 Your Scores
+Section	Your Score / Total	Notes
+Quiz (6 MCQs + 2 Short Answer)	7 / 8	You got Q1 MCQ wrong (correct was b not c), rest correct. Short answers good but could be more detailed.
+Hacker Mindset Challenge	3 / 5	Good initial ideas on privilege escalation, but room to deepen answers (e.g., mention DLL hijacking, scheduled task abuse).
+
+📝 Summary of Today’s Session
+You learned key Linux permission commands (chmod 600), user and group management basics.
+
+Practiced switching users, setting permissions, and understanding root/shadow file access.
+
+Began Windows mastery with focus on service enumeration, scheduled tasks, user and group enumeration.
+
+Covered how permissions impact exploitation chances (e.g., write permissions on service registry keys).
+
+Practiced recognizing privilege escalation vectors on Windows: scheduled tasks, services, unquoted paths.
+
+Learned key commands for Windows enumeration: net user, schtasks, sc, icacls.
+
+Developed hacker mindset questions around privilege escalation techniques when no direct exploit is visible.
+
+🧠 Hacker Mindset Feedback
+You are thinking like a hacker by looking for misconfigurations and permissions — great start!
+
+Next steps: deepen knowledge on DLL hijacking, service path hijacking, and scheduled task abuse.
+
+Also, keep asking “What else?” when no obvious exploit is found — e.g., analyze environment variables, check startup scripts.
+
+Practice mindset exercises daily to build that instinct of always probing further and creatively chaining exploits.
